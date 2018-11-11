@@ -2,6 +2,6 @@
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
 - New Recipes
 - Smelting
-***
+
 **Strawberry Game Mechanics**
 - Arrows Shatter Things
