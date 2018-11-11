@@ -1,9 +1,5 @@
-**Vanilla Crafting Recipes**
-- Stairs
-- Bark/Wood
-***
 **Strawberry Crafting Recipes**
-- Crafting
+- [[Changes to Vanilla|Vanilla-Crafting-Changes]]
 - Arrows
 - Smelting Gravel
 ***
