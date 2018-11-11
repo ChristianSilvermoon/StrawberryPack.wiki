@@ -4,4 +4,5 @@
 - Smelting
 
 **Strawberry Game Mechanics**
+- Hot Tools
 - Arrows Shatter Things
