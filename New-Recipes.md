@@ -4,11 +4,11 @@ This page should list them all, but all of them should unlock in game and become
 
 Shapeless Recipes will list ingredients, while shaped recipes will show a crafting grid.
 
-
 They're organized into categories, for convenience
 - [[Blocks|New Recipes#Blocks]] - Recipes that involve new ways to obtain blocks
 - [[Dye|New Recipes#Dye]] - Recipes involving Dye
 - [[Misc|New Recipes#Misc]] - Recipes that result in Items
+- [[Smelting|New Recipes#Smelting]] - Smelting Recipes
 - [[Special|New Recipes#Special]] - Recipes included for a highly special reason
 - [[Uncondensing Fix|New Recipes#Uncondensing Fix]] - Things you should be able to uncondense in Vanilla
 
@@ -97,6 +97,12 @@ Can craft **2 Gun Powder** using:
 Part of the [[Change to Bookshelves|Vanilla Crafting Changes#Bookshelves  Books]].
 Can craft **9 Books** using:
 - 1 Bookshelf
+
+## Smelting
+Smelting Recipes
+
+### Stone
+Can Smelt `1 Gravel` into **1 Stone**
 
 ## Special
 Recipes included for a highly special reason
