@@ -4,5 +4,5 @@
 
 **Strawberry Game Mechanics**
 - [[Hot Tools|Hot Tools]]
-- [[Arrows Shatter Things||Arrows Shatter Things]]
+- [[Arrows Shatter Things|Arrows Shatter Things]]
 - [[The Scoreboard|The Scoreboard]]
