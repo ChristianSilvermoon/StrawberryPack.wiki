@@ -1,7 +1,7 @@
-**Strawberry Crafting Recipes**
+**Strawberry Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
-- Arrows
-- Smelting Gravel
+- New Recipes
+- Smelting
 ***
 **Strawberry Game Mechanics**
 - Arrows Shatter Things
