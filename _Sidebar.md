@@ -7,3 +7,4 @@
 - [[Hot Tools|Hot Tools]]
 - [[Arrows Shatter Things|Arrows Shatter Things]]
 - [[The Scoreboard|The Scoreboard]]
+- [[Stawberry Seed|Strawberry Seed]]
