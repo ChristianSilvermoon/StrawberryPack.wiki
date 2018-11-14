@@ -5,6 +5,6 @@
 **Strawberry Game Mechanics**
 - [[Misc Mechanics|Misc Mechanics]]
 - [[Hot Tools|Hot Tools]]
-- [[Arrows Shatter Things|Arrows Shatter Things]]
+- [[Destructive Projectiles|Destructive Projectiles]]
 - [[The Scoreboard|The Scoreboard]]
 - [[Stawberry Seed|Strawberry Seed]]
