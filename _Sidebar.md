@@ -11,3 +11,6 @@
 - [[The Scoreboard|The Scoreboard]]
 - [[Stawberry Seed|Strawberry Seed]]
 - [[Warp System|Warp System]]
+
+**Planned Features**
+- [[Experience Books|Experience Books]]
