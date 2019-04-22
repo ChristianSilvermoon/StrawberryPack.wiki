@@ -1,3 +1,5 @@
+**[[Home|Home]]**
+
 **Strawberry Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
 - [[New Recipes|New Recipes]]
