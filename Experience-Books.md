@@ -29,5 +29,5 @@ Level | Name | Value (Levels) | Effects
 4 | Light Opus [L1] | 0 | Resistance and Highlights Hostile Mobs While sneaking
 5 | Shadow Opus [L2] | 30 | L1 + Can spend 5 Levels to poison nearby mobs
 5 | Light Opus [L2] | 30 | L1 + Can spend 5 Levels to give regeneration to players
-6 | Book of Shadow | 60 | Shadow Opus [L2] + Can convert to Offensive Based Enchanted Book
-6 | Book of Light | 60 | Light Opus [L2] + Can convert to Defensive Based Enchanted Book
+6 | Shadow Enchiridion | 60 | Shadow Opus [L2] + Can convert to Offensive Based Enchanted Book
+6 | Light Enchiridion | 60 | Light Opus [L2] + Can convert to Defensive Based Enchanted Book
