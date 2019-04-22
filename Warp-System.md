@@ -1,6 +1,8 @@
 # Strawberry Warp System
 Traversing large distances in the overworld can be a bit of a pain! With the **Warp System** however, it doesn't need to be!
 
+As a note, you can **ONLY** use this system in ***The Overworld***
+
 ## Getting Started
 To begin, you'll need to create a **Book of Warping**. In order to create such a book drop an **Ender Pearl** and a **Book** on top of an ***Enchanting Table***.
 
