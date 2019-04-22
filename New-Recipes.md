@@ -51,7 +51,7 @@ Recipes involving Dye
 
 ### Coal to Dye
 Can craft **1 Black Dye** using:
-- 1 Coal
+- 1 Coal *or* 1 Charcoal
 
 ### Red Sand to Sand
 Can craft **8 Red Sand** using:
@@ -103,14 +103,6 @@ Smelting Recipes
 
 ### Stone
 Can Smelt `1 Gravel` into **1 Stone**
-
-## Special
-Recipes included for a highly special reason
-
-### Charcoal to Coal
-In case you have charcoal from before Strawberry.
-Can craft **1 Coal** using:
-- 1 Charcoal
 
 ## Uncondensing Fix
 Things you should be able to uncondense in Vanilla
