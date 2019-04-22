@@ -9,8 +9,8 @@
 - [[Hot Tools|Hot Tools]]
 - [[Destructive Projectiles|Destructive Projectiles]]
 - [[The Scoreboard|The Scoreboard]]
-- [[Stawberry Seed|Strawberry Seed]]
 - [[Warp System|Warp System]]
 
 **Planned Features**
 - [[Experience Books|Experience Books]]
+- [[Stawberry Seed|Strawberry Seed]]
