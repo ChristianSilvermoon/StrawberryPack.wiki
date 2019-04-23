@@ -11,6 +11,9 @@
 - [[The Scoreboard|The Scoreboard]]
 - [[Warp System|Warp System]]
 
+**Special Features**
+- [[Custom Textures|Custom Textures]]
+
 **Planned Features**
 - [[Experience Books|Experience Books]]
 - [[Stawberry Seed|Strawberry Seed]]
