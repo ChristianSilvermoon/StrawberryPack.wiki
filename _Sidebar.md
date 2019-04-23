@@ -12,7 +12,7 @@
 - [[Warp System|Warp System]]
 
 **Special Features**
-- [[Custom Textures|Custom Textures]]
+- [[Custom Texture Support|Custom Textures Support]]
 
 **Planned Features**
 - [[Experience Books|Experience Books]]
