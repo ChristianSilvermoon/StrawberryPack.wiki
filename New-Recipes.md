@@ -89,6 +89,15 @@ X | a | b | c
 2 | Tripwire Hook | String | Tripwire Hook
 3 | | |
 
+### Trident
+Can craft **1 Trident** using:
+
+X | a | b | c
+--- | --- | --- | ---
+1 | Prismarine Shard | Prismarine Shard | Prismarine Shard
+2 | Prismarine Crystals | Diamond | Prismarine Crystals
+3 | | Diamond |
+
 ### TNT Refund
 Can craft **2 Gun Powder** using:
 - 1 TNT
