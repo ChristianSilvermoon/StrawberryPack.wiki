@@ -18,3 +18,6 @@ X | a | b | c
 
 # Bark/Wood Blocks
 Now give you 4 instead of 3.
+
+# Melting Items
+Melting Iron & Gold Items now gives an *ingot* back instead of a *nugget*. Except Shovels.
