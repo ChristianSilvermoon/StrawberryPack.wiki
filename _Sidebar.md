@@ -7,13 +7,15 @@
 - [[New Recipes|New Recipes]]
 
 **Strawberry Game Mechanics**
-- [[Misc Mechanics|Misc Mechanics]]
-- [[Hot Tools|Hot Tools]]
+- [[Advancements|Advancements]]
+- [[Bunny Murder|Bunny Murder]]
+- [[Crawling|Crawling]]
 - [[Destructive Projectiles|Destructive Projectiles]]
+- [[Hot Tools|Hot Tools]]
+- [[Misc Mechanics|Misc Mechanics]]
 - [[The Scoreboard|The Scoreboard]]
 - [[Warp System|Warp System]]
-- [[Crawling|Crawling]]
-- [[Bunny Murder|Bunny Murder]]
+
 
 **Special Features**
 - [[Custom Texture Support|Custom Textures Support]]
