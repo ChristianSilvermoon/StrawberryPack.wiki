@@ -4,9 +4,9 @@ The Strawberry Pack adds a few Custom Advancements, both new ones and some old o
 ## New
 Name | How To Get
 --- | ---
-Weapons Master | Collect Every Weapon in the game
 Tunes | Get a Music Disc
 [Vinylicious](https://www.youtube.com/watch?v=xAa19f6mEFw) | Collect ALL Music Discs
+Weapons Master | Collect Every Weapon in the game
 
 ## Revived Old Achievements
 Name | How To Get
