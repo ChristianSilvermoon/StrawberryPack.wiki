@@ -3,8 +3,6 @@ The Strawberry Pack uses The Scoreboard for information storage.
 
 Here is a list of all scoreboards used by The Strawberry Pack.
 
-## List of Scoreboards
-
 Objective | Purpose
 --- | ---
 sp_var | Stores Gamerules and other variables
