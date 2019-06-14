@@ -18,7 +18,7 @@ Year | Month | Day | Minecraft Version
 --- | --- | --- | ---
 2019 | June | 14th | 1.14.x
 
-If you're using Minecraft 1.14.x, you're gonna want to use a version
+If you're using Minecraft 1.14.2 for example, you're gonna want to use a version meant for 1.14.x
 
 ## How Do I find My World Folder?
 
