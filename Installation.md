@@ -21,7 +21,7 @@ Year | Month | Day | Minecraft Version
 If you're using Minecraft 1.14.x, you're gonna want to use a version
 
 ## How Do I find My World Folder?
-NOTE: These Only Apply to **STANDARD** Setups using the **Default Launcher**!
+
 
 
 From Within Minecraft:
@@ -29,6 +29,11 @@ From Within Minecraft:
 2. Highlight Your World
 3. Click "Edit"
 4. Click "Open World Folder"
+
+
+***
+
+NOTE: BELOW HERE Only Apply to **STANDARD** Setups using the **Default Launcher**!
 
 On Linux:
 1. Open `~/.minecraft/saves/`
