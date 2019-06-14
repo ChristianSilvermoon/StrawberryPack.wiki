@@ -11,6 +11,7 @@
 - [[The Scoreboard|The Scoreboard]]
 - [[Warp System|Warp System]]
 - [[Crawling|Crawling]]
+- [[Bunny Murder|Bunny Murder]]
 
 **Special Features**
 - [[Custom Texture Support|Custom Textures Support]]
