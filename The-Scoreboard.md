@@ -3,8 +3,7 @@ The Strawberry Pack uses The Scoreboard for information storage.
 
 Here is a list of all scoreboards used by The Strawberry Pack.
 
-## Player Specific Scoreboards
-Some values recorded in scoreboards are specific to certain players and need their own scoreboard objectives. These are:
+## List of Scoreboards
 
 Objective | Purpose
 --- | ---
