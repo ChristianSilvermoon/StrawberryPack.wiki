@@ -16,6 +16,8 @@ X | a | b | c
 2 | Book | Book | Book
 3 | Book | Book | Book
 
+As a bonus, Bookshelves drop *themselves*. You no longer need Silk Touch to pick them back up.
+
 # Bark/Wood Blocks
 Now give you 4 instead of 3.
 
