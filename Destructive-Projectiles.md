@@ -8,7 +8,7 @@ What's that? You don't want projectiles to hurt things? Not to worry! With the f
 /function strawberry:gamerule/destructive_projectiles/false
 ```
 
-## Extending Arrow Shatter
+## Extending What Breaks
 So... you want to make *more* things break when hit?
 I can't promise any useful results with *full blocks*, because of how the system works...
 
