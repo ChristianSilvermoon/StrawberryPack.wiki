@@ -5,6 +5,8 @@
 **Strawberry Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
 - [[New Recipes|New Recipes]]
+- [[Shortcut Recipes|Shortcut Recipes]]
+- [[Creative Recipes|Creative Recipes]]
 
 **Strawberry Game Mechanics**
 - [[Advancements|Advancements]]
