@@ -1,6 +1,6 @@
 **[[Home|Home]]**
 - [[Installation|Installation]]
-- [[Version History|Version-History]]
+- [Releases](https://github.com/ChristianSilvermoon/StrawberryPack/releases)
 
 **Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
