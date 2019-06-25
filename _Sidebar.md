@@ -2,13 +2,14 @@
 
 [[Installation|Installation]]
 
-**Strawberry Crafting**
+**Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
+- [[Creative Recipes|Creative Recipes]]
 - [[New Recipes|New Recipes]]
 - [[Shortcut Recipes|Shortcut Recipes]]
-- [[Creative Recipes|Creative Recipes]]
+- [[Smelting|Smelting]]
 
-**Strawberry Game Mechanics**
+**Game Mechanics**
 - [[Advancements|Advancements]]
 - [[Bunny Murder|Bunny Murder]]
 - [[Crawling|Crawling]]
