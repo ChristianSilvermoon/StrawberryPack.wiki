@@ -1,8 +1,6 @@
 **[[Home|Home]]**
-
-[[Installation|Installation]]
-
-[[Version History|Version-History]]
+- [[Installation|Installation]]
+- [[Version History|Version-History]]
 
 **Crafting**
 - [[Changes to Vanilla|Vanilla-Crafting-Changes]]
