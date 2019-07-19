@@ -25,4 +25,4 @@
 
 **Planned Features**
 - [[Experience Books|Experience Books]]
-- [[Stawberry Seed|Strawberry Seed]]
+- [[Strawberry Seed|Strawberry Seed]]
