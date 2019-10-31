@@ -24,5 +24,6 @@
 - [[Custom Texture Support|Custom Textures Support]]
 
 **Planned Features**
+- [[Minecraft 1.15|Minecraft 1.15]]
 - [[Experience Books|Experience Books]]
 - [[Strawberry Seed|Strawberry Seed]]
