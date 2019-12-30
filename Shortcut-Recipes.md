@@ -50,6 +50,6 @@ There are TWO additional ways to craft a dispenser.
 3 | | Stick | String 
 
 Shapeless Recipe:
-- Dispenser
+- Dropper
 - Bow
 
