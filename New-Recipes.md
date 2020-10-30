@@ -52,14 +52,14 @@ Can craft **1 Black Dye** using:
 - 1 Coal *or* 1 Charcoal
 
 ### Red Sand to Sand
-Can craft **8 Red Sand** using:
-- 8 Sand
-- 1 Red Dye`
-
-### Sand to Red Sand
 Can craft **8 Sand** using:
 - 8 Red Sand
-- 1 White Dye`
+- 1 White Dye
+
+### Sand to Red Sand
+Can craft **8 Red Sand** using:
+- 8 Sand
+- 1 Red Dye
 
 ## Misc
 Recipes that result in Items
